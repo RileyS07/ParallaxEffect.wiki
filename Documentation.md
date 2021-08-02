@@ -6,7 +6,8 @@ function parallaxEffect.new(speed: number?)
 ```
 
 ```lua
--- Pushes the layers into the direction of the delta (negative is left and positive is right) and the distance they go is affected by the speed applied.
+-- Pushes the layers into the direction of the delta (negative is left and positive is right)
+-- and the distance they go is affected by the speed, the layer position, and this delta.
 function parallaxEffect:Update(deltaValue: number)
 ```
 
@@ -36,7 +37,7 @@ function parallaxEffect:Destroy()
 ```
 
 ```lua
--- Allows you to dynamically change the speed applied to effect (manually set speeds won't be overridden by this)
+-- Allows you to dynamically change the speed applied to effect. (manually set speeds won't be overridden by this)
 function parallaxEffect:SetSpeed(speed: number)
 ```
 
